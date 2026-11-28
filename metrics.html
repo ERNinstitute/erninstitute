@@ -10,7 +10,7 @@
 <meta property="og:description" content="Calculate article-level citation metrics in your browser, with a transparent reporting summary and optional Excel download."/>
 <meta property="og:type" content="website"/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;display=swap" rel="stylesheet"/>
-<link href="styles.css?v=20261111simplified" rel="stylesheet"/>
+<link href="styles.css?v=20261128footer" rel="stylesheet"/>
 <link href="images/ERN_logo_brain_only.svg" rel="icon" type="image/svg+xml"/>
 <link href="https://erninstitute.com/metrics.html" rel="canonical"/>
 
@@ -304,8 +304,14 @@
 </main>
 <footer class="footer">
   <div class="footer-inner">
-    <span>© <span id="year"></span> ERN Institute. All rights reserved.</span>
-    <span>Experience-Related Neuroplasticity.</span>
+    <span>ERN Institute Inc. · Toronto, Ontario</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="/research.html">Research</a>
+      <a href="/tools/">Tools</a>
+      <a href="/consulting.html">Consulting</a>
+      <a href="https://ernpress.com/">ERN Press</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
   </div>
 </footer>
 </div>
@@ -313,7 +319,6 @@
 <script src="navigation-dropdown.js"></script>
 <script src="citation-metrics.js?v=20261111journalmatch"></script>
 <script>
-document.getElementById("year").textContent = new Date().getFullYear();
 (function () {
   const btn = document.querySelector('.nav-toggle');
   const nav = document.querySelector('#site-nav');

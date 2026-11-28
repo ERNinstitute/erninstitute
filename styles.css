@@ -806,11 +806,30 @@ a.ecosystem-strip-item:hover {
   margin: 0 auto;
   padding: 1.2rem var(--page-gutter);
   display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 1rem;
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.footer-links a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.footer-links a:focus-visible {
+  outline-offset: 3px;
+}
+
 
 ul {
   margin-top: 0.4rem;

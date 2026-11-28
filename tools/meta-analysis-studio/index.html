@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Free browser-based effect-size preparation, classical meta-analysis and publication-ready exports."/>
 <meta name="twitter:image" content="https://erninstitute.com/images/meta-analysis-studio-preview-branded-20261105.png"/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;display=swap" rel="stylesheet"/>
-<link href="/styles.css?v=20261105c" rel="stylesheet"/>
+<link href="/styles.css?v=20261128footer" rel="stylesheet"/>
 <link href="/images/ERN_logo_brain_only.svg" rel="icon" type="image/svg+xml"/>
 <link rel="canonical" href="https://erninstitute.com/tools/meta-analysis-studio/"/>
 
@@ -486,8 +486,14 @@
 </main>
 <footer class="footer">
   <div class="footer-inner">
-    <span>© <span id="year"></span> ERN Institute. All rights reserved.</span>
-    <span>Experience-Related Neuroplasticity.</span>
+    <span>ERN Institute Inc. · Toronto, Ontario</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="/research.html">Research</a>
+      <a href="/tools/">Tools</a>
+      <a href="/consulting.html">Consulting</a>
+      <a href="https://ernpress.com/">ERN Press</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
   </div>
 </footer>
 </div>
@@ -499,7 +505,6 @@
 <script src="/studio-analytics.js?v=20261104a" defer></script>
 <script src="/navigation-dropdown.js"></script>
 <script>
-document.getElementById("year").textContent = new Date().getFullYear();
 (function () {
   const btn = document.querySelector('.nav-toggle');
   const nav = document.querySelector('#site-nav');
