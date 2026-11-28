@@ -814,6 +814,17 @@ a.ecosystem-strip-item:hover {
   font-size: 0.9rem;
 }
 
+.footer-identity {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.footer-identity > span + span {
+  border-inline-start: 1px solid currentColor;
+  padding-inline-start: 0.45rem;
+}
+
 .footer-links {
   display: flex;
   flex-wrap: wrap;
