@@ -21,6 +21,17 @@
   gtag('js', new Date());
   gtag('config', 'G-6PPEJ1SFX7');
 </script>
+<style>
+/* Keep section headings visible below the sticky navigation after anchor jumps. */
+main > section[id] {
+  scroll-margin-top: max(0px, calc(var(--education-header-height, 100px) + 1rem - 3.5rem));
+}
+@media (max-width: 900px) {
+  main > section[id] {
+    scroll-margin-top: max(0px, calc(var(--education-header-height, 100px) + 1rem - 2.75rem));
+  }
+}
+</style>
 </head>
 <body>
 <div class="page">
@@ -246,6 +257,21 @@
     document.body.classList.remove('nav-open');
     btn.setAttribute('aria-expanded', 'false');
   });
+})();
+</script>
+
+<script>
+(function () {
+  const header = document.querySelector('.header');
+  if (!header) return;
+  const syncHeaderOffset = () => {
+    if (document.body.classList.contains('nav-open')) return;
+    document.documentElement.style.setProperty('--education-header-height', `${Math.ceil(header.getBoundingClientRect().height)}px`);
+  };
+  syncHeaderOffset();
+  if ('ResizeObserver' in window) new ResizeObserver(syncHeaderOffset).observe(header);
+  window.addEventListener('resize', syncHeaderOffset);
+  document.querySelector('#site-nav')?.addEventListener('click', syncHeaderOffset);
 })();
 </script>
 
